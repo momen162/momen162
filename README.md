@@ -19,7 +19,7 @@ I am a data analyst passionate about uncovering insights that drive business dec
 *An advanced Excel Dashboard using Power Query, Data Modeling (Star Schema), and Dynamic Charting.*
 
 <a href="https://github.com/momen162/Global-Sales-Performance-Dashboard.git">
-  <img src="Dashboard_Preview.png" width="100%" alt="Sales Dashboard" style="border-radius: 10px; border: 2px solid #082F43;">
+  <img src="[Dashboard_Preview.png](https://github.com/momen162/Global-Sales-Performance-Dashboard/blob/main/Dashboard_Preview.png?raw=true)" width="100%" alt="Sales Dashboard" style="border-radius: 10px; border: 2px solid #082F43;">
 </a>
 
 **Key Features:**
@@ -28,7 +28,7 @@ I am a data analyst passionate about uncovering insights that drive business dec
 - **Demographic Targeting:** Segmentation of customer age groups ($18M revenue driver).
 - **Architecture:** Built on a normalized Star Schema with 5 dimension tables.
 
-[👉 View Full Project & Case Study]((https://github.com/momen162/Global-Sales-Performance-Dashboard.git)
+[👉 View Full Project & Case Study](https://github.com/momen162/Global-Sales-Performance-Dashboard.git)
 
 ---
 
@@ -43,6 +43,6 @@ I am a data analyst passionate about uncovering insights that drive business dec
 <a href="www.linkedin.com/in/md-momen-miah-487205242">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="mailto:[YOUR EMAIL]">
+<a href="mailto:miah15-4789@diu.edu.bd">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
