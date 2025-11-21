@@ -19,7 +19,7 @@ I am a data analyst passionate about uncovering insights that drive business dec
 *An advanced Excel Dashboard using Power Query, Data Modeling (Star Schema), and Dynamic Charting.*
 
 <a href="https://github.com/momen162/Global-Sales-Performance-Dashboard.git">
-  <img src="[Dashboard_Preview.png](https://github.com/momen162/Global-Sales-Performance-Dashboard/blob/main/Dashboard_Preview.png?raw=true)" width="100%" alt="Sales Dashboard" style="border-radius: 10px; border: 2px solid #082F43;">
+  <img src="https://github.com/momen162/Global-Sales-Performance-Dashboard/blob/main/Dashboard_Preview.png?raw=true" width="100%" alt="Sales Dashboard" style="border-radius: 10px; border: 2px solid #082F43;">
 </a>
 
 **Key Features:**
@@ -34,7 +34,7 @@ I am a data analyst passionate about uncovering insights that drive business dec
 
 ### 📊 GitHub Stats
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117" alt="Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=momen162&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117" alt="Stats" />
 </p>
 
 ---
